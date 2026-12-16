@@ -1,0 +1,24 @@
+﻿<svg width="900" height="95" viewBox="0 0 900 95" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0.65"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .w1 { animation: shift1 7s ease-in-out infinite alternate; }
+    .w2 { animation: shift2 5s ease-in-out infinite alternate; }
+    .ft { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-weight: 600; font-size: 13.5px; }
+    @keyframes shift1 { from { transform: translateX(-25px); } to { transform: translateX(25px); } }
+    @keyframes shift2 { from { transform: translateX(20px); } to { transform: translateX(-20px); } }
+  </style>
+  <path class="w1" d="M-40 45 C 150 5, 320 85, 500 45 C 680 5, 790 85, 940 45 L 940 95 L -40 95 Z" fill="url(#waveGrad1)"/>
+  <path class="w2" d="M-40 58 C 160 90, 340 20, 520 58 C 700 95, 810 25, 940 58 L 940 95 L -40 95 Z" fill="url(#waveGrad2)"/>
+  <text x="450" y="76" text-anchor="middle" fill="#F8FAFC" class="ft">Built with precision • Always learning, always shipping 🚀</text>
+</svg>
